@@ -1,0 +1,9 @@
+.footer-text{
+    color:blue
+}
+.footer-box{
+    display: flex;
+    align-items: flex-end;
+    margin-top: auto;
+    /* justify-content: space-evenly; */
+}

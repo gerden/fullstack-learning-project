@@ -2,7 +2,9 @@ import React from 'react'
 
 const home = () => {
   return (
-    <div>home</div>
+    <div>
+      <h1 className='title'>HOME</h1>
+    </div>
   )
 }
 
